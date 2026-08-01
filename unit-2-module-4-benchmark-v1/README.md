@@ -1,0 +1,17 @@
+- `setUp`: Set up a new WhiteNoiseMachine for each test.
+- Methods:
+    - `test_initial_state`: Test if Initial state starts out correctly
+    - `test_changing_power`: Test if you can change the power from off to on, and on to off.
+    - `test_changing_sound`: Test if you can change the sound. Make sure it loops.
+    - `test_increase_volume`: Test if you can increase the volume.
+    - `test_increase_volume_max`: Test to make sure the volume cannot go over 100.
+    - `test_decrease_volume`: Test if you can decrease the volume.
+    - `test_decrease_volume_max`: Test to make sure the volume cannot go under 0.
+    - `test_reset`: Test if you can reset your white noise machine.
+    - `test_successful_valid_command`: Test if you can do specific actions based on if the power is on or off. You must test both.
+    - `test_unsuccessful_valid_command`: Test if you get an error message if you input the wrong action based on if the power is on or off. You must test both.
+- Functions:
+    - `test_successful_logic_when_power_on`: Test if the logic does exactly what its suppose to do.
+    - `test_unsuccessful_logic_when_power_on`: Test if the function returns the correct message for invalid input.
+    - `test_successful_logic_when_power_off`: Test if the logic does exactly what its suppose to do.
+    - `test_unsuccessful_logic_when_power_off`: Test if the function returns the correct message for invalid input.
